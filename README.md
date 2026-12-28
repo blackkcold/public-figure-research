@@ -11,6 +11,16 @@
 
 > 本 skill 是 `celebrity-research` 的通用化升级版，保留娱乐向 schema，扩展至多领域。
 
+## Public-data research / 公开数据调研
+
+**Public Figure Research** is an agent skill for documenting publicly accessible follower counts and public collaboration evidence across Weibo, Douyin, Xiaohongshu and Bilibili. It prepares a structured CSV and a source-aware research report. Read the [skill instructions](SKILL.md) and [security policy](SECURITY.md) before use.
+
+- Typical task: compare publicly listed follower counts for named public figures, and record source links, observation time and missing data.
+- Use only publicly accessible sources or a user-authorized API within the provider's permitted usage. Do not use private account data, credentials, browser-session extraction, or workarounds to access restricted data. If a result is inaccessible, record it as unavailable rather than expanding collection, bypassing an access control or guessing.
+- Do not collect or publish unnecessary personal information. Verify identity matches and distinguish observed counts from estimates.
+
+从上述公开数据入口开始，遇到登录、限流或平台访问限制应停止该来源并标注缺失；仅使用有权访问、符合来源规则的公开页面或授权 API。
+
 ## Agent 适配
 
 本 skill 使用**通用 agent 交互模式**，不依赖特定平台：

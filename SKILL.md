@@ -2,7 +2,7 @@
 name: public-figure-research
 description: 通用公众人物调研并输出结构化 CSV 与报告。用于查粉丝量、品牌合作、待播内容、商业价值，支持多领域（手机/3C、汽车、美妆等）。
 version: 1.1.1
-license: MIT
+license: LicenseRef-MITNC-1.0
 author: blackkcold
 repository: https://github.com/blackkcold/public-figure-research
 ---

@@ -28,7 +28,7 @@ log "📦 安装 public-figure-research 到 $SKILL_DIR"
 
 # 1. 复制 skill 文件
 mkdir -p "$SKILL_DIR/scripts"
-cp "$SRC_DIR/SKILL.md" "$SRC_DIR/config.yaml" "$SKILL_DIR/"
+cp "$SRC_DIR/SKILL.md" "$SRC_DIR/config.yaml" "$SRC_DIR/LICENSE" "$SRC_DIR/NOTICE.md" "$SKILL_DIR/"
 cp "$SRC_DIR"/scripts/*.py "$SRC_DIR/scripts/check_env.sh" "$SKILL_DIR/scripts/"
 log "✅ skill 文件已复制"
 

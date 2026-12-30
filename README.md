@@ -1,7 +1,7 @@
 # public-figure-research
 
 ![Version](https://img.shields.io/badge/version-v1.1.1-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![Platform](https://img.shields.io/badge/platform-macOS-lightgrey)
 ![GitHub stars](https://img.shields.io/github/stars/blackkcold/public-figure-research)
@@ -65,7 +65,7 @@ public-figure-research/
 ├── SECURITY.md           # 安全与合规声明
 ├── CONTRIBUTING.md       # 贡献指南
 ├── CHANGELOG.md          # 版本变更记录
-└── LICENSE               # MIT 协议
+└── LICENSE               # MITNC-1.0 协议
 ```
 
 ## 一键部署
@@ -171,9 +171,11 @@ python3 scripts/fetch_cookie.py --cleanup
 - **平台风险**：抖音有 verify_check 风控和频率限制，小红书有签名风控
 - **法律合规**：自动化数据访问可能违反平台服务条款，使用者需自担风险
 
-## 开源协议
+## 许可协议
 
-[MIT](LICENSE) © 2026 blackkcold
+复制或转分发项目时，请将完整 `LICENSE` 和 `NOTICE.md` 一并保留；将技能复制到宿主目录时也应随附许可文本。
+
+[MITNC-1.0（MIT + NO CLAUDE）](LICENSE) © 2026 blackkcold。本协议仅适用于当前版本中项目自有且有权重新许可的内容，属于源码公开许可，并非 OSI 认可的开源许可；此前版本已授予的权利及第三方原许可不受影响。
 
 ## 贡献
 
